@@ -10,15 +10,14 @@ You started something on another computer, in another app or with another AI. Π
 | --- | --- | --- |
 | ![The choices behind the microphone button](docs/img/readme-mic.jpg) | ![A question that says in plain words what an AI wants to do, waiting for a fingerprint](docs/img/readme-ask.jpg) | ![The question before everything found is deleted](docs/img/readme-delete.jpg) |
 
-- Your phone or the medallion can listen and take pictures. Your computer keeps the pictures, and what it hears as text you can search.
-- Keeps your talks: voice calls with your AI on your phone, what you write in Claude Code and ChatGPT on your computers, and talks with your own local model. Any app that uses MCP can save to it.
-- Tells your AI your situational state: where you are, what you're doing, who you're with, how urgent it is.
-- "Show me what I was working on in the den": your AI finds the file, copies it to the computer you're at and opens it.
-- Your AI runs commands and long jobs on your computers, and tells you how far they are. One fingerprint is good for hours.
-- See and use a computer's screen from your phone.
-- Calls, texts, apps, photos, lights: ask your AI, or use your own automations.
+- Control all of your computers from your phone. Open their screens, type on them, run things on them.
+- Do everything by phone: your computers, calls, texts, apps, photos, lights. Ask your AI, or tap it yourself.
+- Your AI works on any of your computers: it finds files, runs commands and long jobs, and tells you how far they are.
+- It remembers. Your phone or the medallion can listen and take pictures, and your talks with your AI are kept. Your computer keeps it all, and you can search it.
+- It knows your situational state: where you are, what you're doing, who you're with, how urgent it is.
+- Coming: it speaks up by itself when it has something for you.
 - Use more than one AI: ChatGPT, Claude, your own local model. They share the same memory.
-- Delete what you want.
+- You have full control: what it keeps, who reads it, what it may do. Delete what you want.
 
 ## ΠAN Link
 
