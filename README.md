@@ -81,7 +81,8 @@ Your choice
 
 | | Needs |
 | --- | --- |
-| Computer that stays on | Windows 10 or 11, or Linux (64 bit). 16 GB of memory. 22 GB of free disk space, 16 GB of it to download |
+| Computer that stays on | Windows 10 or 11, or Linux (64 bit). At least 16 GB of RAM. |
+| First installation | Setup downloads about 16 GB and needs 22 GB of free disk space. If it detects 24 GB of RAM or more, it downloads about 20 GB and needs 26 GB free. |
 | Phone | Android 12 or later, 64-bit ARM. About 1 GB of free space |
 | Large model | Your own local model on a computer strong enough for it, or your plan with ChatGPT or Claude |
 | Other computers | Windows 10 or 11, or Linux with X11. No Mac yet |
@@ -114,8 +115,8 @@ Install ΠAN on this computer for me. Follow https://raw.githubusercontent.com/T
 
 ## Privacy
 
-- What ΠAN keeps stays on your computer. An AI you connect gets what you allow it to read.
-- Listening also keeps what others say near you. You can turn that off. Many places need their yes.
+- ΠAN stores your memory on your computer. If you connect a cloud AI, its provider receives what you allow it to read. [What leaves your home](MORE.md#what-leaves-your-home)
+- When listening is on, ΠAN saves what everyone says at home by default. You can change this in Settings. Ask before recording others.
 - Money apps are locked. Deleting, buying and posting need your fingerprint.
 - One of your devices that reads far more than usual is stopped until you give your fingerprint.
 
