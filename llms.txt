@@ -1,0 +1,7 @@
+# ΠAN
+
+> ΠAN is a person's own memory. It runs on their computer, and the AI they already use (Claude, ChatGPT or another) can search it. Using their devices needs their fingerprint on their paired Android phone.
+
+- [Install ΠAN for a person](https://raw.githubusercontent.com/Tereseus/pan-releases/main/INSTALL-WITH-AI.md): the steps for an AI that can run commands on their computer, what only the person may do, and what the exit codes mean
+- [Terms](https://raw.githubusercontent.com/Tereseus/pan-releases/main/TERMS.md): the person agrees to these before anything is installed
+- [Downloads](https://github.com/Tereseus/pan-releases/releases/latest): Windows and the Android app. Linux has its own release, with the tag `linux`
