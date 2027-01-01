@@ -61,8 +61,8 @@ Not sure about a step? Show this page to an AI and tell it where you are. Or let
 - Your own local model never needs one. It runs at home, like ΠAN.
 - A cloud AI like ChatGPT or Claude runs on its maker's computers. To call ΠAN directly, those need an address on the internet that leads to your computer.
 - Without one it still works. ChatGPT reaches ΠAN through its app on your computer. In a voice call with Claude, ΠAN's app on your phone passes the questions and the answers on.
-- With one the answers come faster, and Claude's website can use ΠAN too.
-- It has to be your own address, with a certificate. ΠAN gives you none, and nothing of ours stands in between. Each app still needs your fingerprint before it gets in.
+- Get one if you can. With one the answers come faster, a call uses ΠAN directly, and Claude's website can use ΠAN too. Without one is the slower way.
+- It has to be your own address, with a certificate. Tailscale Funnel is one way to get it. ΠAN gives you none, and nothing of ours stands in between. Each app still needs your fingerprint before it gets in.
 
 ## What leaves your home
 

@@ -23,7 +23,7 @@ You started something on another computer, in another app or with another AI. Π
 
 Your phone and your computers reach each other over ΠAN's own encrypted link, built on WireGuard. No account, no SSH, no remote desktop to set up. Away from home it works when your router lets it in; Setup asks the router for you.
 
-A local model needs nothing more. A cloud AI like ChatGPT or Claude runs on its maker's computers, and those can only call ΠAN directly at a public address. You don't need one: without it, your phone or your computer passes things on. [How that works](MORE.md#a-public-address)
+A local model needs nothing more. A cloud AI like ChatGPT or Claude runs on its maker's computers, and those can only call ΠAN directly at a public address. Set up your own if you can: it is faster, and a call with your AI can do more. Without one it still works, but slower, because your phone or your computer passes things on. [How that works](MORE.md#a-public-address)
 
 ## Three sizes of AI
 
