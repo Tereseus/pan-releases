@@ -13,11 +13,29 @@ You started something on another computer, in another app or with another AI. Π
 - Control all of your computers from your phone. Open their screens, type on them, run things on them.
 - Do everything by phone: your computers, calls, texts, apps, photos, lights. Ask your AI, or tap it yourself.
 - Your AI works on any of your computers: it finds files, runs commands and long jobs, and tells you how far they are.
-- It remembers. Your phone or the medallion can listen and take pictures, and your talks with your AI are kept. Your computer keeps it all, and you can search it.
+- It remembers. Your phone can listen and take pictures, and so will the medallion, which is coming. Your talks with your AI are kept. Your computer keeps it all, and you can search it.
 - It knows your situational state: where you are, what you're doing, who you're with, how urgent it is.
 - Coming: it speaks up by itself when it has something for you.
 - Use more than one AI: ChatGPT, Claude, your own local model. They share the same memory.
 - You have full control: what it keeps, who reads it, what it may do. Delete what you want.
+
+## How you use it
+
+![Hold the power button, your AI opens, say what you want, ΠAN does the work, give your fingerprint when it is needed, and it tells you it is done](docs/img/readme-steps.png)
+
+What else you can ask:
+
+![Your memory, status reports on long jobs, your other MCPs, always on for your situational state, a look at things through the camera, all your AIs sharing one memory and asking each other, messages and calls with your family on your ΠAN, and with friends who have their own ΠAN](docs/img/readme-more.png)
+
+## How it fits together
+
+![You talk to Claude, ChatGPT or your own local model. Over one connection, MCP, each gets the same memory and tools from ΠAN on your computer that stays on. Over its own encrypted link ΠAN reaches your computers, your phone and your home](docs/img/readme-how.png)
+
+**Which voice?** For talking, use Claude or ChatGPT if you can. Their live voice is much better than a local one today: you can interrupt it, and it sounds natural. ΠAN gives it your memory and your devices. A local model works too, when you want to keep it at home.
+
+**Start it with the power button.** In your phone's settings, under Default apps, pick Claude as the digital assistant app. Then hold the power button and talk. ChatGPT can be picked too, but its talk from the button reaches ΠAN only at [a public address](MORE.md#a-public-address). Many phones come with Gemini there, which can't use ΠAN in a call yet.
+
+**One connection is enough.** Your AI can run commands on your computers, so it can use the programs you already have there. It can even start another AI in a terminal, like Claude Code or a program with your own local model, and that one uses the MCP servers you set up for it there. Such a command asks for your fingerprint.
 
 ## ΠAN Link
 
@@ -90,6 +108,8 @@ Your choice
 No phone? The AI apps on your computer can still save to the memory, and read it if you say so in Setup.
 
 ## Installation
+
+![Three steps: press Install on your computer, scan two codes with your phone, tap Turn it on](docs/img/readme-install.png)
 
 1. Download and open Setup, then press Install.
    - Windows: `PAN-Setup.cmd` from the [release page](https://github.com/Tereseus/pan-releases/releases/latest). If Windows warns you: More info, Run anyway.
