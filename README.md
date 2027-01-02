@@ -29,7 +29,7 @@ What else you can ask:
 
 ## How it fits together
 
-![From your phone, your computer or the car, and later the medallion, you talk to Claude, ChatGPT or your own local model. Over one connection, MCP, each gets the same memory and tools from ΠAN on your computer that stays on. Over its own encrypted link ΠAN reaches your computers, your phone and your home](docs/img/readme-how.png)
+![With you: your phone, and later the medallion, you talk or type. On the internet: Claude or ChatGPT, best for voice calls, connected to ΠAN by MCP. At your home: ΠAN on your computer that stays on, your own local model, your computers, your lights and plugs. Your phone also reaches home straight, over the encrypted link of ΠAN](docs/img/readme-how.png)
 
 **Which voice?** For talking, use Claude or ChatGPT if you can. Their live voice is much better than a local one today: you can interrupt it, and it sounds natural. ΠAN gives it your memory and your devices. A local model works too, when you want to keep it at home.
 
