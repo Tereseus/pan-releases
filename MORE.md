@@ -24,7 +24,8 @@ Not sure about a step? Show this page to an AI and tell it where you are. Or let
 ## What needs your fingerprint
 
 - An app gets in with your fingerprint, once.
-- The first time an app wants to look around on your computers, work on one, or write to another AI, your phone asks. That yes counts for 8 hours while you are home.
+- With the first app you let in, one yes also lets your AIs find your files, send them from one of your devices to another, and ask each other things. It counts while you are home and lasts until you turn it off.
+- The first time an app wants to run commands on your computers, or to have another AI change something, your phone asks. That yes counts for 8 hours while you are home.
 - A computer or an extra phone you only use from afar can be made a remote device, once: its screen then opens from your own devices without a question, and your AIs work on that computer, also when you are away and with administrator rights where ΠAN has them. ΠAN still asks when it sees deleting, installing, replacing a file or a safety setting in a command; a script can do all of it. And the hub computer always asks. A device of another person, a child's too, can never be one.
 - Each time: buying, posting, and any command where ΠAN sees deleting, installing, replacing a file or a safety setting. A script does what is written in it, so let an AI work only where you would let it write one.
 - Places where keys and passwords are kept are left out. ΠAN knows the usual ones by name, not every one there is.
